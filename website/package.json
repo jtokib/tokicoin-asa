@@ -21,6 +21,6 @@
   "author": "TokiCoin Team",
   "license": "MIT",
   "devDependencies": {
-    "vite": "^7.0.4"
+    "vite": "^7.3.2"
   }
 }
